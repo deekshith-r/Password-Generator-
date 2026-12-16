@@ -1,2 +1,26 @@
-# Password-Generator using Python-
-![Screenshot 2023-04-26 232431](https://user-images.githubusercontent.com/99900421/234662295-e5c0216a-f011-443f-9ded-75bc994a8fb6.png)
+# Password Generator & Strength Lab
+
+**Live demo:** https://deekshith-r.github.io/Projects/apps/password-generator/
+
+
+
+## Features
+
+- Cryptographically secure generation with crypto.getRandomValues and rejection sampling (no modulo bias)
+- Passwords with selectable character sets, or word-based passphrases
+- Entropy in bits and an offline crack-time estimate
+- Analyser for your own passwords: common words, sequences, repeats and years
+- Session history and one-click copy; nothing leaves the browser
+
+## Tech
+
+Single self-contained HTML file: HTML, CSS and vanilla JavaScript, with no build step and no server. Open `index.html` in a browser to run it locally.
+
+## Original version
+
+The original Python program is kept in this repository as `pass.py`. The web edition above is a full rebuild with more features.
+
+## Author
+
+**Deekshith R**, Assistant Professor, Department of Information Science and Engineering, GM University, Davanagere.
+Portfolio: https://deekshith-r.github.io/ | All projects: https://deekshith-r.github.io/Projects/
